@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="practica de tienda virtual trabajo colaborativo" />
+    <meta name="keywords" content="tienda online, practica, github, bootstrap, colaborativo" />
+    <meta name="author" content="exequiel cabrera" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="shortcut icon" href="#" type="image/x-icon" />
+    <title>Tienda virtual</title>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-dark bg-black sticky-top">
+        <div class="container">
+          <a class="navbar-brand fw-bold" href="../index.html"> <i class="bi bi-lightning-charge-fill text-brand"></i> DeReMate </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">Mates</a></li>
+              <li class="nav-item">
+                <a class="nav-link" href="#"><i class="bi bi-cart3"></i> Carrito</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main class="container my-4">
+      <nav style="--bs-breadcrumb-divider: &quot;>&quot;" aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="#">Inicio</a></li>
+          <li class="breadcrumb-item"><a href="#">Mates</a></li>
+          <li class="breadcrumb-item active">Mate Imperial</li>
+        </ol>
+      </nav>
+      <section class="row">
+        <article class="col-lg-6">
+          <img src="https://images.pexels.com/photos/34424835/pexels-photo-34424835.jpeg" class="img-fluid rounded shadow-sm mb-3 w-100 detail-main" alt="Mate imperial" />
+          <div class="row">
+            <div class="col-4"><img src="https://images.pexels.com/photos/34424835/pexels-photo-34424835.jpeg" class="img-fluid rounded w-100 detail-thumb" alt="" /></div>
+            <div class="col-4"><img src="https://images.pexels.com/photos/34424835/pexels-photo-34424835.jpeg" class="img-fluid rounded w-100 detail-thumb" alt="" /></div>
+            <div class="col-4"><img src="https://images.pexels.com/photos/34424835/pexels-photo-34424835.jpeg" class="img-fluid rounded w-100 detail-thumb" alt="" /></div>
+          </div>
+        </article>
+        <section class="col-lg-6">
+          <span>Nuevo</span>
+          <h1>Mate Imperial</h1>
+          <div class="mb-3 text-primary"><span class="small me-2">4.6</span><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> <span class="text-muted small ms-2">(25 opiniones)</span></div>
+          <p class="text-muted fs-4 text-decoration-line-through">$71.000</p>
+          <p class="display-6 fw-bold">$59.990 <span class="small fs-6 border border-success rounded-1 bg-success text-light">15% off</span></p>
+          <p class="text-muted">Mate imperial de algarrobo y alpaca premium forrado en cuero</p>
+          <h6>Color</h6>
+          <div class="btn-group" role="group">
+            <input type="radio" class="btn-check" name="Color" id="negro" autocomplete="off" />
+            <label class="btn btn-outline-dark" for="negro">NEGRO</label>
+            <input type="radio" class="btn-check" name="Color" id="blanco" autocomplete="off" />
+            <label class="btn btn-outline-dark" for="blanco">BLANCO</label>
+            <input type="radio" class="btn-check" name="Color" id="marron" autocomplete="off" />
+            <label class="btn btn-outline-dark" for="marron">MARRON</label>
+          </div>
+          <div class="d-grid gap-2 d-md-flex mt-4">
+            <button class="btn btn-dark btn-lg flex-grow-1"><i class="bi bi-cart-plus"></i>Agregar al carrito</button>
+            <button class="btn btn-outline-danger btn-lg"><i class="bi bi-heart"></i></button>
+          </div>
+          <a href="#" class="btn btn-link mt-3 ps-0"><i class="bi bi-arrow-left"></i>Volver al catalogo</a>
+          <div class="accordion mt-4" id="infoproductos">
+            <div class="accordion-item">
+              <h2 class="accordion-header ">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#descripcion">Descripción</button>
+              </h2>
+              <div id="descripcion" class="accordion-collapse collapse show" data-bs-parent="#infoproductos">
+                <div class="accordion-body">
+                  El Mate Imperial Algarrobo y Alpaca Premium Forrado en Cuero de la marca Mateando es una pieza única que combina elegancia y funcionalidad., ideal para disfrutar de un buen momento de mate. Su diseño en madera de algarrobo y alpaca, complementado con un forro de cuero, le otorga un toque sofisticado y duradero
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#característica">Característica</button>
+              </h2>
+              <div id="característica" class="accordion-collapse collapse" data-bs-parent="#infoproductos">
+                <div class="accordion-body">
+                  <ul>
+                    <li><strong>Modelo:</strong>Imperial Algarrobo y Alpaca Forrado en Cuero</li>
+                    <li><strong>Tipo de mater:</strong>Imperial Algarrobo y Alpaca Forrado en Cuero</li>
+                    <li><strong>Color:</strong>Negro</li>
+                    <li><strong>Capacidad del mate:</strong>150Ml</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#envios">Envíos y devoluciones</button>
+              </h2>
+              <div id="envios" class="accordion-collapse collapse" data-bs-parent="#infoproductos">
+                <div class="accordion-body">
+                  Envío gratis en compras superiores a $50.000. Cambios dentro de los 30 días.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+    <footer class="bg-black text-light py-4 mt-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-12 text-center">
+            <p class="mb-0">&copy; 2026 DeReMate.</p>
+          </div>
+          <div class="col-12 text-center mt-2">
+            <a href="#" class="text-light fs-4 me-3"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="text-light fs-4 me-3"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="text-light fs-4"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  </body>
+</html>
